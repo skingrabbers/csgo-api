@@ -1,6 +1,6 @@
 # csgo-api
 
-Self-hosted CS2 item names in the 13 Skin Grabbers locales. [ByMykel/CSGO-API](https://github.com/ByMykel/CSGO-API) only publishes `en` and `zh-CN`; its generator can produce more, so this repo runs that generator unmodified on a schedule and publishes small name maps.
+Self-hosted CS2 item names in the 14 Skin Grabbers locales. [ByMykel/CSGO-API](https://github.com/ByMykel/CSGO-API) only publishes `en` and `zh-CN`; its generator can produce more, so this repo runs that generator unmodified on a schedule and publishes small name maps.
 
 ## Consuming
 
@@ -27,7 +27,7 @@ Ids cover everything in upstream `all.json` (per-wear skins such as `skin-e757fd
 | zh-CN | zh-CN |
 | pt | pt-BR |
 | es | es-ES |
-| fr, de, it, nl, sv, tr, ja, pl, ko | same as locale |
+| fr, de, it, nl, sv, tr, ja, pl, ko, ru | same as locale |
 
 The map lives in `build_names.mjs` and nowhere else. The build fails if a folder is missing or a locale has under 90% of the `en` ids.
 

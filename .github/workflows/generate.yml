@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  LANGUAGES: en,zh-CN,pt-BR,es-ES,fr,de,it,nl,sv,tr,ja,pl,ko
+  LANGUAGES: en,zh-CN,pt-BR,es-ES,fr,de,it,nl,sv,tr,ja,pl,ko,ru
 
 jobs:
   build:

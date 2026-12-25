@@ -7,7 +7,7 @@ import { join, resolve } from "node:path";
 // Upstream folder -> site locale. The only place this mapping lives.
 const LOCALES = {
     en: "en", "zh-CN": "zh-CN", "pt-BR": "pt", "es-ES": "es",
-    fr: "fr", de: "de", it: "it", nl: "nl", sv: "sv", tr: "tr", ja: "ja", pl: "pl", ko: "ko",
+    fr: "fr", de: "de", it: "it", nl: "nl", sv: "sv", tr: "tr", ja: "ja", pl: "pl", ko: "ko", ru: "ru",
 };
 const MIN_COVERAGE = 0.9;
 
